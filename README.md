@@ -41,6 +41,20 @@ $ $PROMPT = "[{pyhistnum}]$ "
 [5]$ 
 ```
 
+## Starship
+
+For starship users, the xontrib also updates `$PYRTN_HISTNUM` after each command so it can be displayed with starship modules.
+
+Example `starship.toml` snippet:
+
+```toml
+format = "...${env_var.PYRTN_HISTNUM}..."
+
+[env_var.PYRTN_HISTNUM]
+format = "[\\[]($style)[$env_value](bold)[\\] ]($style)"
+style = "blue"
+```
+
 ## Credits
 
 This package was created with [xontrib cookiecutter template](https://github.com/xonsh/xontrib-cookiecutter).
